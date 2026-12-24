@@ -271,7 +271,14 @@ export default function Home() {
                 What are you working on?
                 <textarea name="message" rows={4} placeholder="Tell me about the role or project…" required />
               </label>
-              <div className="captcha" data-netlify-recaptcha="true" />
+              {/* Netlify injects the reCAPTCHA widget here at deploy time. dangerouslySetInnerHTML
+                  keeps React from wiping that injected markup when the page hydrates. */}
+              <div
+                className="captcha"
+                data-netlify-recaptcha="true"
+                suppressHydrationWarning
+                dangerouslySetInnerHTML={{ __html: '' }}
+              />
               <button type="submit" className="btn btn-light">Send message</button>
               <p className="form-note">
                 Or email me directly: <a href={`mailto:${email}`}>{email}</a>
