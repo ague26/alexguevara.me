@@ -101,11 +101,11 @@ input, textarea, button { font: inherit; }
 .section-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 40px; }
 .section-head .h2 { margin: 0; }
 .section-head p { margin: 0; font-size: 16px; color: var(--muted); max-width: 420px; }
-.feature { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 40px; align-items: center; padding: 20px 40px 20px 20px; margin-bottom: 16px; }
+.feature { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; align-items: stretch; padding: 20px 40px 20px 20px; margin-bottom: 16px; }
 .logo-panel { background: var(--dark); border-radius: 20px; display: flex; align-items: center; justify-content: center; padding: 48px; }
-.feature .logo-panel { aspect-ratio: 16 / 10; }
-.feature .logo-panel img { width: 70%; max-width: 420px; }
-.feature-copy { display: flex; flex-direction: column; gap: 16px; padding: 12px 0; }
+.feature .logo-panel { min-height: 240px; }
+.feature .logo-panel img { width: 64%; max-width: 340px; height: auto; }
+.feature-copy { display: flex; flex-direction: column; justify-content: center; gap: 16px; padding: 24px 0; }
 .feature-copy .eyebrow { font-weight: 600; letter-spacing: 0.06em; }
 .feature-title { font-family: var(--font-display), sans-serif; font-size: 34px; line-height: 1.1; font-weight: 600; margin: 0; }
 .body { margin: 0; font-size: 16px; line-height: 1.6; color: var(--ink-2); }
