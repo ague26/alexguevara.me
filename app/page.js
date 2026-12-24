@@ -35,7 +35,6 @@ export default function Home() {
               <strong>Hey, I’m Alex.</strong>
               <span>Full-stack developer · Jersey City, NJ</span>
             </div>
-            <span className="badge"><span className="dot" aria-hidden="true" />Open to work</span>
           </div>
           <h1>I connect storefronts to the systems that <em>run the business.</em></h1>
           <p className="lede">

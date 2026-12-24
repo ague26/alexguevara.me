@@ -6,7 +6,7 @@ const grotesk = Space_Grotesk({ subsets: ['latin'], variable: '--font-display', 
 const caveat = Caveat({ subsets: ['latin'], weight: '600', variable: '--font-hand', display: 'swap' });
 
 const description =
-  'Full-stack developer in Jersey City building Shopify stores, booking sites and the POS, loyalty, CRM and email integrations behind them. Open to work.';
+  'Full-stack developer in Jersey City building Shopify stores, booking sites and the POS, loyalty, CRM and email integrations behind them.';
 
 export const metadata = {
   metadataBase: new URL('https://alexguevara.me'),
